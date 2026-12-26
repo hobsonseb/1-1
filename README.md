@@ -5,8 +5,8 @@
 ## 저장소 및 배포
 
 - GitHub 저장소: https://github.com/hobsonseb/1-1
-- GitHub Pages 배포 예정 URL: https://hobsonseb.github.io/1-1/
-- 배포 상태: 아직 미배포. 실제 파일 업로드 및 Pages 활성화가 필요합니다.
+- GitHub Pages 배포 URL: https://hobsonseb.github.io/1-1/
+- 배포 상태: 2026-12-26 GitHub Pages 배포 완료 및 실제 접속 확인.
 - GitHub 사용자 이름: `hobsonseb`
 
 ## 사용 기술
@@ -84,7 +84,7 @@
 - 프로필 이미지는 얼굴 사진 대신 기존 AI 창작 이미지를 사용했습니다. Creative Lab의 4가지 스타일 이미지는 새로 생성한 원본 AI 무드보드로, CSS를 이용해 각 영역을 표시합니다. 스타일 추천은 미리 정의한 설명을 보여주는 프런트엔드 기능입니다(실제 영상 생성 API는 사용하지 않습니다).
 - 소셜 링크는 제공된 GitHub 계정의 프로필 및 현재 웹사이트 저장소으로 연결합니다.
 
-## 스크린샷
+## 스크린샷 (저장소 업로드 대기 중)
 
 ### 데스크톱
 
@@ -128,7 +128,7 @@ Chromium에서 아래 항목을 실제로 실행해 확인했습니다. GitHub A
 - Creative Lab 4개 스타일 선택 및 이미지·상세 정보 전환
 - 일반 테스트 과정에서 처리되지 않은 JavaScript 예외 없음
 
-스크린샷은 실제 GitHub API 응답을 표시한 로컬 Chromium 화면입니다. VS Code Live Server 자체와 배포 후 사이트는 잠재적인 별도 환경이므로 추가 확인이 필요합니다.
+스크린샷은 실제 GitHub API 응답을 표시한 로컬 Chromium 화면입니다. VS Code Live Server 자체는 별도로 검증하지 않았습니다. 배포 후 사이트에서는 이미지 로딩, GitHub API, 다크 모드, 영상 스타일 전환, 문의 폼 검증을 실제로 확인했습니다.
 
 ## GitHub Pages 배포 방법
 
