@@ -1,4 +1,4 @@
-/* 미션 1-1: 사용자 이벤트 → 상태 변경 → DOM 업데이트 */
+/* 사용자 이벤트 → 상태 변경 → DOM 업데이트 */
 const GITHUB_USER = 'hobsonseb';
 const PORTFOLIO_REPO = '1-1';
 const GITHUB_API = `https://api.github.com/users/${GITHUB_USER}/repos?per_page=100&sort=updated`;
@@ -289,7 +289,7 @@ contactForm.addEventListener('submit', (event) => {
 
   if (results.every(Boolean)) {
     formResult.classList.remove('error');
-    formResult.textContent = '입력 내용이 정상적으로 확인되었습니다. (과제용 폼 · 실제 전송 없음)';
+    formResult.textContent = '입력 내용이 정상적으로 확인되었습니다. (데모 폼 · 실제 전송 없음)';
     contactForm.reset();
     fields.forEach((field) => {
       formState[field.name] = '';
